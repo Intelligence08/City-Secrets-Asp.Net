@@ -178,7 +178,6 @@ namespace CitySecrets.Migrations
                         .HasColumnType("nvarchar(500)");
 
                     b.Property<int?>("UserId")
-                        .IsRequired()
                         .HasColumnType("int");
 
                     b.HasKey("AttemptId");
@@ -847,8 +846,7 @@ namespace CitySecrets.Migrations
                     b.HasOne("CitySecrets.Models.User", "User")
                         .WithMany("LoginAttempts")
                         .HasForeignKey("UserId")
-                        .OnDelete(DeleteBehavior.Restrict)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.Navigation("User");
                 });
