@@ -92,19 +92,3 @@ JWT-based authentication with:
 
 Access Swagger UI at `https://localhost:7001/swagger` to test API endpoints interactively.
 
-## Team
-
-**Nile University - Software Engineering Course**
-
-- Myar Sadek
-- Noran Elhalwagui
-- Ayten Mohamed
-- Habibatallah Mahdi
-- Philopater Ayman
-
-
-##License
-
-Academic project - Nile University © 2024
-
-
